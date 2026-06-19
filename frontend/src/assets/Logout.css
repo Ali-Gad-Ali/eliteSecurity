@@ -1,0 +1,9 @@
+.logout-item {
+  margin-top: 40px;
+  color: #e63946;
+  font-weight: bold;
+}
+
+.logout-item:hover {
+  color: #ff4d4d;
+}

@@ -1,0 +1,177 @@
+/* ---------------------- Theme Basics ---------------------- */
+.light-theme { 
+  background: #ffffff; 
+  color: #080808 !important; 
+}
+
+.dark-theme { 
+  background: #0f0f0f; 
+  color: #ffffff; 
+}
+
+/* ---------------------- Device Container ---------------------- */
+.device-container {
+  padding: 30px;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); 
+  gap: 25px; 
+  color: inherit; /* يرث اللون حسب الثيم */
+}
+
+.hide {
+  display: grid; 
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 25px; 
+}
+
+/* ---------------------- Title ---------------------- */
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+  grid-column: 1 / -1; /* يمتد على كامل الأعمدة */
+}
+
+/* ---------------------- Cards ---------------------- */
+.card5 {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #0005;
+  transition: 0.3s;
+}
+
+.card5:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px #0008;
+}
+
+.card5 h2 {
+  margin-top: 0;
+  font-size: 22px; 
+}
+
+/* Theme-specific cards */
+.light-theme .card5 {
+  color: #080808 !important;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+.dark-theme .card5 { 
+  color: #ffffff !important; 
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 0 18px rgba(255,255,255,0.12), 0 8px 30px rgba(2,6,23,0.6);
+}
+
+/* ---------------------- Tables ---------------------- */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #333;
+}
+
+.light-theme .styled-table,
+.light-theme .styled-table thead,
+.light-theme .box {
+  background: #ffffff;
+  color: #080808;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+.dark-theme .styled-table,
+.dark-theme .styled-table thead,
+.dark-theme .box nav {
+  background: #070707;
+  color: #ffffff;
+}
+
+/* ---------------------- Lists ---------------------- */
+.list li,
+.alert-list li {
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 6px;
+}
+
+.light-theme .list li,
+.light-theme .alert-list li {
+  background: #ffffff !important;
+  color: #080808 !important;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6) !important;
+}
+
+.dark-theme .list li,
+.dark-theme .alert-list li {
+  background: #070707;
+  color: #ffffff;
+}
+
+/* ---------------------- Flowchart ---------------------- */
+.flowchart {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.box {
+  padding: 12px;
+  border-radius: 6px;
+  margin: 5px auto;
+  width: 60%;
+}
+
+.end {
+  /* background: red; */
+       /* background: linear-gradient(185deg, #7c3ac3, #5563b8) !important; */
+  color: white;
+}
+
+.arrow {
+  font-size: 20px;
+  margin: 3px 0;
+}
+
+/* ---------------------- Buttons ---------------------- */
+.btn5 {
+  display: block;
+  /* background: red; */
+    background: linear-gradient(185deg, #7c3ac3, #5563b8) !important;
+  border: none;
+  padding: 10px 20px;
+  margin: 15px auto 0;
+  border-radius: 8px;
+  color: black;
+  cursor: pointer;
+}
+
+.btn5:hover {
+  background: white;
+}
+
+/* ---------------------- Specific Elements ---------------------- */
+.device-container > .card:nth-child(6) {
+  grid-column: 1 / 2;
+  justify-self: center;
+  width: 100%;
+  height: fit-content; /* لتناسب ProgressCircle */
+}
+
+.progress {
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.light-theme h1{
+  color: #7826d0 !important;
+}

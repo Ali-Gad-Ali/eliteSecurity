@@ -1,0 +1,165 @@
+
+
+
+
+.home-container {
+  padding: 30px;
+  /* background: white; */
+  /* color: white; */
+  min-height: 100vh;
+}
+
+.titlee {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* نضيف الكونتينر المسؤول عن ترتيب الكروت */
+ .cards-container {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);/* كل صف فيه كارتين */
+  gap: 20px;
+}
+
+
+/* .card3 {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #0002;
+  transition: 0.3s;
+ 
+}  */
+
+
+.card3 {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #0002;
+  transition: 0.3s;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.card3:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px #0008;
+}
+
+ .card3 h2 {
+  margin-top: 0;
+  font-size: 22px;
+  text-align: center;
+}
+
+.alert-list li,
+.response-list li {
+  /* background: #1d202a; */
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+/*  #7826d0, #07145d */
+
+ /* .green { color: #7826d0; }
+ .yellow { color:#07145d; } */
+  .green { color: #d03726; }
+ .yellow { color:#92820c; }
+
+/* موبايل: يبقى كارت واحد فقط */
+@media (max-width: 600px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* .progress{
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+
+.progress {
+  flex: 1;                 /* ياخد المساحة المتاحة */
+  display: flex;
+  justify-content: center; /* توسيط أفقي */
+  align-items: center;     /* توسيط رأسي */
+}
+
+.light-theme  {
+   background: #ffffff;
+  color: #0a0a0a !important
+    /* background: #0f0f0f;
+   color: #ffffff;  */
+ }
+.dark-theme {
+   /* background: #ffffff;
+  color: #0a0a0a !important */
+   background: #0f0f0f;
+   color: #ffffff; 
+  }
+.light-theme .card3 {
+  background: #ffffff;
+  color:black !important;
+ box-shadow:0 8px 30px rgba(2,6,23,0.6);
+ }
+ 
+.dark-theme .card3{ 
+   /* background: #0f0f0f; */
+     color: #ffffff !important; 
+ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+   box-shadow: 0 0 18px rgba(255,255,255,0.12), 0 8px 30px rgba(2,6,23,0.6);
+
+}
+
+.dark-theme .alert-list li{
+   background: #070707;
+   color: #ffffff;
+}
+
+.light-theme .alert-list li{
+   box-shadow:0 8px 30px rgba(2,6,23,0.6);
+  background: #ffffff ;
+  color: #080808;
+}
+
+.dark-theme .response-list li {
+   background: #070707;
+   color: #ffffff;
+}
+
+.light-theme .response-list li {
+   box-shadow:0 8px 30px rgba(2,6,23,0.6);
+  background: #ffffff ;
+  color: #080808;
+}
+.num {
+  margin-top: 2rem;
+  display: block;
+}
+
+
+
+.light-theme .num text {
+  fill: #080808; /* أسود في light mode */
+}
+
+.dark-theme .num text {
+  fill: white; /* أبيض في dark mode */
+}
+.light-theme h1{
+  color: #7826d0 !important;
+}

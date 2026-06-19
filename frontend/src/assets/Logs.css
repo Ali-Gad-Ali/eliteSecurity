@@ -1,0 +1,134 @@
+.logs-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  animation: fadeContainer 0.7s ease;
+}
+
+@keyframes fadeContainer {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.light-theme .page-title{
+  color: #5a18a1 !important;
+}
+/* Cards */
+.log-card {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transform: translateY(12px);
+  opacity: 0;
+  animation: slideFade 0.7s ease forwards;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.log-card:hover {
+  transform: translateY(-3px)!important;
+  /* box-shadow: 0 0 25px #0008; */
+ background-color: rgba(193, 187, 187, 0.326);
+}
+.log-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.log-card h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+    /* color:  #7826d0;  */
+}
+
+/* تدريجي — كرت ورا كرت */
+
+.fade-item:nth-child(2) { animation-delay: 0.3s;
+transition: 0.3s;
+}
+.fade-item:nth-child(3) { animation-delay: 0.6s;
+transition: 0.3s; }
+.fade-item:nth-child(4) { animation-delay: 0.9s; 
+transition: 0.3s;}
+.fade-item:nth-child(5) { animation-delay: 1.2s; 
+transition: 0.3s;}
+.fade-item:nth-child(6) { animation-delay: 1.5s;
+transition: 0.3s; }
+.fade-item:hover{
+   transform: translateY(-3px);
+}
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Export Section */
+.export-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: slideFade 0.7s ease forwards;
+  animation-delay: 1.8s;
+}
+
+.export-btn {
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+/* زرار CSV */
+.csv {
+  background:linear-gradient(150deg,var(--accent),var(--accent-2));
+  color: #fff;
+}
+.csv:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(246, 204, 52, 0.489);
+     background:linear-gradient(50deg,var(--accent),var(--accent-2));
+}
+
+/* زرار JSON */
+.json {
+  /* background-color: #4caf50; */
+   background:linear-gradient(50deg,var(--accent),var(--accent-2));
+  color: #fff;
+}
+.json:hover {
+  transform: translateY(-3px);
+ box-shadow: 0 5px 18px rgba(246, 204, 52, 0.489);
+ background:linear-gradient(150deg,var(--accent),var(--accent-2));
+}
+
+
+.light-theme .log-card {
+ box-shadow:0 8px 30px rgba(2,6,23,0.6);
+ }
+.dark-theme .log-card { 
+  
+     color: #ffffff; 
+ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+   box-shadow: 0 0 18px rgba(255,255,255,0.12), 0 8px 30px rgba(2,6,23,0.6);
+
+}

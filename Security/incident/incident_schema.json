@@ -1,0 +1,15 @@
+{
+  "incident": {
+    "required": ["incident_type", "severity", "description", "timestamp"],
+    "severities": ["low", "medium", "high", "critical"],
+    "fields": {
+      "incident_type":  "string",
+      "severity":       "string",
+      "source_ip":      "string",
+      "source_mac":     "string",
+      "description":    "string",
+      "response_taken": "string",
+      "timestamp":      "ISO8601"
+    }
+  }
+}

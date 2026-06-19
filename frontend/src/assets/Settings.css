@@ -1,0 +1,224 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------- MAIN CONTAINER ------------------- */
+
+.settings-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.settings-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+/* ============================= */
+/*        LIGHT THEME            */
+/* ============================= */
+
+.light-theme {
+  background: #ffffff;
+  color: #000000 !important;
+}
+
+.light-theme h1 {
+  color: #000 !important;
+}
+
+.light-theme .settings-container {
+  background: transparent;
+}
+
+.light-theme .card2 {
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.15);
+}
+
+/* ============================= */
+/*          DARK THEME           */
+/* ============================= */
+
+.dark-theme {
+  background: #0f0f0f;
+  color: #ffffff !important;
+}
+
+.dark-theme h1 {
+  color: #ffffff !important;
+}
+.light-theme h1 {
+  color: #5a18a1 !important;
+}
+
+.dark-theme .settings-container {
+  background: transparent;
+}
+
+.dark-theme .card2 {
+  color: #ffffff !important;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  box-shadow: 0 0 18px rgba(255,255,255,0.12), 0 8px 30px rgba(2,6,23,0.6);
+}
+
+/* ------------------- HEADINGS OF CARDS ------------------- */
+
+.settings-container .card2 h2 {
+  margin-top: 0;
+ 
+}
+
+/* ------------------- INPUTS ------------------- */
+
+.settings-container label {
+  display: block;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.settings-container input[type="text"],
+.settings-container input[type="password"],
+.settings-container select {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.settings-container input[type="checkbox"] {
+  margin-left: 10px;
+  transform: scale(1.2);
+}
+
+/* ------------------- CARD BASE STYLE ------------------- */
+
+ .card2 {
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  transform: translateY(12px);
+  opacity: 0;
+  animation: slideFade 0.7s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover {
+  transform: translateY(-4px)!important;
+    background-color: rgba(193, 187, 187, 0.326);
+}
+
+/* .card2:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+ */
+
+
+
+
+
+.light-theme .card2 {
+ box-shadow:0 8px 30px rgba(2,6,23,0.6);
+ }
+.dark-theme .card2 { 
+  
+     color: #ffffff; 
+ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+   box-shadow: 0 0 18px rgba(255,255,255,0.12), 0 8px 30px rgba(2,6,23,0.6);
+
+}
+
+/* ------------------- ANIMATION DELAYS ------------------- */
+
+.card2:nth-child(1) { animation-delay: 0.3s; }
+.card2:nth-child(2) { animation-delay: 0.6s; }
+.card2:nth-child(3) { animation-delay: 0.9s; }
+
+.fade-item:nth-child(1) { animation-delay: 0.3s; }
+.fade-item:nth-child(2) { animation-delay: 0.6s; }
+.fade-item:nth-child(3) { animation-delay: 0.9s; }
+.fade-item:nth-child(4) { animation-delay: 1.2s; }
+
+/* ------------------- ANIMATION ------------------- */
+
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .card2 >*{
+  margin-bottom:8px;
+ 
+   transform: translateY(-15px); 
+  animation: alertPop 0.7s ease forwards ;
+} */
+
+/* @keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px) scale(0.95); }
+  60% { opacity: 1; transform: translateY(-4px) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+} */
+/* @keyframes alertPop {
+  0% { opacity: 0; transform: translateY(-15px) scale(0.95);animation-delay: 0.4s; }
+  60% { opacity: 1; transform: translateY(-4px) scale(1.02); animation-delay: 0.7s;}
+  100% { opacity: 1; transform: translateY(0) scale(1); animation-delay: 0.9s;}
+} */
+
+
+/*  */
+
+/* .fade-item {
+  opacity: 0;
+  transform: translateY(-15px); 
+  animation: fadeDown 0.7s ease forwards;
+  animation-delay: var(--delay); 
+}
+
+@keyframes fadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+ 
+  60% {
+     opacity: 1; 
+     transform: translateY(-4px) scale(1.02);
+     }
+ 
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} */
+.light-theme h1{
+  color: #7826d0 !important;
+}

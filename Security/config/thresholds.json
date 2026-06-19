@@ -1,0 +1,20 @@
+{
+  "detection": {
+    "deauth_packets_per_second": 10,
+    "disassoc_packets_per_second": 10,
+    "bruteforce_ssh_attempts": 5,
+    "bruteforce_ftp_attempts": 5,
+    "bruteforce_telnet_attempts": 5,
+    "rogue_ap_signal_threshold": -70
+  },
+  "system_health": {
+    "cpu_warning_percent": 70,
+    "cpu_critical_percent": 90,
+    "ram_warning_percent": 70,
+    "ram_critical_percent": 90,
+    "storage_warning_percent": 75,
+    "storage_critical_percent": 90,
+    "temperature_warning_celsius": 65,
+    "temperature_critical_celsius": 80
+  }
+}

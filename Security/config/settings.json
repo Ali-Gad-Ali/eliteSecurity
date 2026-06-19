@@ -1,0 +1,24 @@
+{
+  "network": {
+    "monitor_interface": "wlan1",
+    "scan_interface": "eth0",
+    "target_network": "192.168.1.0/24",
+    "gateway": "192.168.1.1",
+    "scan_interval_minutes": 30
+  },
+  "gsm": {
+    "port": "/dev/ttyS0",
+    "baudrate": 9600,
+    "admin_phone": "+201000000000",
+    "sms_enabled": true,
+    "call_enabled": false
+  },
+  "firewall": {
+    "auto_block": true
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  }
+}

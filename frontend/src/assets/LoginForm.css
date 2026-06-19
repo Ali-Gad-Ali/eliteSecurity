@@ -1,0 +1,231 @@
+/* LoginForm.css */
+
+/* ------------------- General Styling ------------------- */
+
+
+/* ------------------- Main Container ------------------- */
+
+
+
+
+
+/* LoginRegister.css */
+.main-container {
+  display: flex;
+  max-width: 900px;
+  width: 90%;
+  height: 500px;
+  margin: 50px auto;
+background: linear-gradient(to bottom, #111827 0%, #000000 100%);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(196, 196, 196, 0.6);
+  overflow: hidden;
+}
+
+/* Info Panel */
+.form-info {
+  flex: 1 1 40%;
+ background:linear-gradient(90deg,var(--accent),var(--accent-2));
+
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.form-info h2 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+
+}
+.form-box h2{
+  color: #fff;
+  margin-bottom: 4px;
+}
+.form-info p {
+  font-size: 1em;
+}
+
+/* Form Box */
+.form-box {
+  flex: 1 1 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Forms */
+.form-login, .form-register {
+  position: absolute;
+  width: 100%;
+  max-width: 350px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.form-login.active, .form-register.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #555;
+  background-color: #555;
+  border-radius: 8px;
+}
+.input-group .pass{
+  color: #fff;
+}
+.input-group input, .input-group select {
+  width: 100%;
+  padding: 12px 15px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+}
+.input-group input, .input-group option {
+  
+  color: #060606;
+}
+
+.input-group input::placeholder {
+  color: #aaa;
+}
+
+.main-container .btn {
+  width: 70%;
+  padding: 12px;
+  border-radius: 30px;
+ background:linear-gradient(90deg,var(--accent),var(--accent-2));
+
+  border: none;
+  color: #fff;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.toggle-text {
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+.toggle-text span {
+  color: #8a2be2;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff4d4f;
+  font-size: 0.85em;
+  text-align: left;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .form-info, .form-box {
+    flex: 1 1 100%;
+    border-radius: 20px 20px 0 0;
+  }
+}
+/* Forms */
+.form-login, .form-register {
+  position: absolute;
+  width: 100%;
+  max-width: 350px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) translateX(100%); /* نبدأ خارج الشاشة */
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.6s ease; /* smooth animation */
+}
+
+.form-login.active {
+  transform: translate(-50%, -50%) translateX(0); /* يرجع مكانه */
+  opacity: 1;
+  pointer-events: all;
+}
+
+.form-register.active {
+  transform: translate(-50%, -50%) translateX(0);
+  opacity: 1;
+  pointer-events: all;
+}
+/* ! */
+
+
+/* Mobile XS — أقل من 480px */
+@media (max-width: 480px) {
+  .main-container {
+    width: 95%;
+    height: auto;
+  }
+
+  .form-info h2 {
+    font-size: 1.6em;
+  }
+
+  .form-info p {
+    font-size: 0.9em;
+  }
+
+  .form-login,
+  .form-register {
+    max-width: 260px;
+  }
+
+  .input-group input,
+  .input-group select {
+    padding: 10px;
+    font-size: 0.9em;
+  }
+}
+
+/* Mobile — أقل من 768px */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .form-info,
+  .form-box {
+    flex: 1 1 100%;
+  }
+  .form-login,
+  .form-register {
+    max-width: 300px;
+  }
+}
+
+/* Tablet — أقل من 1024px */
+@media (max-width: 1024px) {
+  .main-container {
+    width: 95%;
+  }
+}
+
+/* Small Laptops — أقل من 1280px */
+@media (max-width: 1280px) {
+  .main-container {
+    width: 90%;
+  }
+}

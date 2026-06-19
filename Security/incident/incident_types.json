@@ -1,0 +1,11 @@
+{
+  "deauth_attack":      { "severity": "high",     "category": "wifi",    "auto_respond": true  },
+  "disassoc_flood":     { "severity": "high",     "category": "wifi",    "auto_respond": true  },
+  "rogue_ap":           { "severity": "critical", "category": "wifi",    "auto_respond": false },
+  "possible_evil_twin": { "severity": "medium",   "category": "wifi",    "auto_respond": false },
+  "bruteforce_ssh":     { "severity": "high",     "category": "service", "auto_respond": true  },
+  "bruteforce_ftp":     { "severity": "high",     "category": "service", "auto_respond": true  },
+  "bruteforce_telnet":  { "severity": "high",     "category": "service", "auto_respond": true  },
+  "probe_request":      { "severity": "low",      "category": "device",  "auto_respond": false },
+  "c2_communication":   { "severity": "critical", "category": "malware", "auto_respond": true  }
+}
